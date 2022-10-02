@@ -1,4 +1,6 @@
-1.	Explain what the simple List component does.
+*
+***
+*1.	Explain what the simple List component does.
 Ans.  In React, Lists can be created in a similar way as we create lists in JavaScript. The List component allows us to display a list of pages or links.
 
 2.	What problems/warnings are there with the code?
